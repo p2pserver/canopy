@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf5eb">
+  <meta name="description" content="Discover featured recipes, quick 30-minute meals, and seasonal cooking inspiration with Roma.">
+  <title>Roma — Discover, Cook & Save</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Roma home">
+      <span class="brand-mark" aria-hidden="true">R</span><span>Roma</span>
+    </a>
+
+    <form class="nav-search" id="searchForm" role="search">
+      <label class="sr-only" for="searchType">Search category</label>
+      <select id="searchType" aria-label="Search category">
+        <option>Recipes</option><option>Quick Meals</option><option>Healthy Recipes</option><option>Keto Recipes</option>
+      </select>
+      <label class="sr-only" for="searchInput">Search recipes, meals, or ingredients</label>
+      <input id="searchInput" type="search" placeholder="Search recipes, meals, or ingredients..." autocomplete="off">
+      <button class="search-submit" type="submit" aria-label="Search"><span aria-hidden="true">⌕</span></button>
+    </form>
+
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation">☰</button>
+    <nav class="primary-nav" id="primaryNav">
+      <a href="#how-it-works">How It Works</a>
+      <a href="#quick-meals">Simple Recipes</a>
+      <a href="#seasonal">Shop</a>
+      <a href="#footer" class="sign-in">Sign In</a>
+      <a href="#app" class="button button-small">Get the App</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="app">
+      <div class="hero-copy">
+        <h1>Discover, cook and<br>save on <span>great meals.</span></h1>
+        <p class="hero-subtitle">Find delicious recipes, plan your meals, and shop ingredients near you — all in one place.</p>
+        <div class="hero-actions">
+          <a class="button" href="#featured">Find Recipes <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="#how-it-works"><span class="play-icon">▶</span> See How It Works</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" id="how-it-works">
+        <div class="red-swoosh"></div>
+        <img class="hero-food" src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1000&q=85" alt="A bowl of pasta with tomato sauce and fresh basil">
+        <div class="phone" aria-label="Roma recipe app preview">
+          <div class="phone-top"><span>9:41</span><span>● ● ▰</span></div>
+          <div class="phone-brand"><span class="mini-r">R</span> Roma <span class="phone-menu">☰</span></div>
+          <div class="phone-search">Search recipes... <b>⌕</b></div>
+          <div class="phone-feature">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=80" alt="">
+            <div class="phone-feature-text"><strong>Easy Dinner Recipes<br>in 30 Minutes</strong><span>View Recipes →</span></div>
+          </div>
+          <div class="phone-cats">
+            <span>🍴<b>Quick<br>Meals</b></span><span>🌿<b>Healthy<br>Recipes</b></span><span>🧁<b>Desserts</b></span><span>📖<b>Books</b></span>
+          </div>
+        </div>
+        <a class="button button-outline hero-how" href="#how-it-works"><span class="play-icon">▶</span> See How It Works</a>
+      </div>
+    </section>
+
+    <section class="content-section featured-section" id="featured">
+      <div class="section-heading">
+        <h2>Explore Featured Recipes</h2>
+        <a href="#quick-meals">View All Categories <span>→</span></a>
+      </div>
+      <div class="featured-grid">
+        <a class="featured-card" href="#quick-meals">
+          <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=700&q=80" alt="Roasted chicken with herbs" onerror="this.src='https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=700&q=80'">
+          <div><h3>Main Dishes</h3><p>Hearty recipes for lunch and dinner.</p></div>
+        </a>
+        <a class="featured-card" href="#quick-meals">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Fresh healthy salad">
+          <div><h3>Healthy Recipes</h3><p>Nutritious and delicious meals for any lifestyle.</p></div>
+        </a>
+        <a class="featured-card" href="#seasonal">
+          <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=80" alt="Cupcakes with frosting">
+          <div><h3>Desserts &amp; Baking</h3><p>Cakes, cookies, and sweet treats for every occasion.</p></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="content-section" id="quick-meals">
+      <div class="section-heading">
+        <h2>Simple 30 Minute Meals</h2>
+        <a href="#quick-meals">View More <span>→</span></a>
+      </div>
+      <div class="quick-grid">
+        <a class="meal-card" href="#featured"><div class="meal-image"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=700&q=85" alt="Garlic butter salmon with vegetables"><span class="time-pill">◷ 30 min</span></div><h3>Garlic Butter Salmon</h3></a>
+        <a class="meal-card" href="#featured"><div class="meal-image"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=85" alt="Chicken stir fry with vegetables"><span class="time-pill">◷ 30 min</span></div><h3>Chicken Stir-Fry</h3></a>
+        <a class="meal-card" href="#featured"><div class="meal-image"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=85" alt="Creamy chicken pasta"><span class="time-pill">◷ 30 min</span></div><h3>Creamy Chicken Pasta</h3></a>
+        <a class="meal-card" href="#featured"><div class="meal-image"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=85" alt="Golden quesadillas"><span class="time-pill">◷ 30 min</span></div><h3>Beef Quesadillas</h3></a>
+      </div>
+    </section>
+
+    <section class="content-section seasonal-section" id="seasonal">
+      <div class="section-heading">
+        <h2>Popular Seasonal Favorites</h2>
+        <a href="#seasonal">View More <span>→</span></a>
+      </div>
+      <div class="seasonal-grid">
+        <a class="season-card" href="#featured"><img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&fit=crop&w=500&q=85" alt="Creamy autumn soup"><div><h3>Fall Favorites</h3><p>Cozy recipes with seasonal flavors.</p></div></a>
+        <a class="season-card" href="#featured"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=85" alt="Holiday roast dinner"><div><h3>Holiday Recipes</h3><p>Festive meals for every celebration.</p></div></a>
+        <a class="season-card" href="#featured"><img src="https://images.unsplash.com/photo-1490474418585-ba9ba4a0e1d9?auto=format&fit=crop&w=500&q=85" alt="Fresh seasonal berries" onerror="this.src='https://images.unsplash.com/photo-1490474418585-ba9ba4a0e1d9?auto=format&fit=crop&w=500&q=85'"><div><h3>Spring Recipes</h3><p>Fresh and flavorful seasonal dishes.</p></div></a>
+        <a class="season-card" href="#featured"><img src="https://images.unsplash.com/photo-1560089000-7433a4ebbd64?auto=format&fit=crop&w=500&q=85" alt="Fresh summer corn and vegetables"><div><h3>Summer Recipes</h3><p>Light, fresh meals for warmer days.</p></div></a>
+      </div>
+    </section>
+
+    <section class="content-section shop-section" id="shop">
+      <div class="shop-heading">
+        <div>
+          <h2>Shop Kitchen Essentials &amp; Meal Solutions</h2>
+          <p>Discover top-rated products and services to cook easier, meal plan smarter, and save time in the kitchen.</p>
+        </div>
+        <a href="#shop-products">Shop Now <span>→</span></a>
+      </div>
+      <div class="shop-grid" id="shop-products">
+        <a class="shop-card" href="#shop">
+          <img src="https://images.unsplash.com/photo-1584990347449-a1e6f5a1a6b8?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Red enameled cookware">
+          <div><h3>Cookware &amp; Bakeware</h3><p>Durable tools for every recipe.</p></div>
+        </a>
+        <a class="shop-card" href="#shop">
+          <img src="https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Modern kitchen appliance">
+          <div><h3>Kitchen Appliances</h3><p>Time-saving appliances for quick meals.</p></div>
+        </a>
+        <a class="shop-card" href="#shop">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Fresh meal prep ingredients">
+          <div><h3>Meal Prep Essentials</h3><p>Containers, planners, and prep tools.</p></div>
+        </a>
+        <a class="shop-card" href="#shop">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Fresh groceries and vegetables">
+          <div><h3>Grocery Delivery</h3><p>Get recipe ingredients delivered to your door.</p></div>
+        </a>
+        <a class="shop-card" href="#shop">
+          <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Cookbooks and recipe books">
+          <div><h3>Cookbooks &amp; Guides</h3><p>Step-by-step recipes and meal plans.</p></div>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="footer-brand">
+      <a class="brand brand-footer" href="#"><span class="brand-mark">R</span><span>Roma</span></a>
+      <p>Discover recipes, plan meals, and find ingredients near you.</p>
+    </div>
+    <div class="footer-column"><h3>Recipes &amp; Meal Plans</h3><a href="#featured">Browse Recipes</a><a href="#quick-meals">Simple Recipes</a><a href="#featured">Healthy Recipes</a></div>
+    <div class="footer-column"><h3>Books</h3><a href="#footer">Cookbooks</a><a href="#footer">Meal Plan Guides</a><a href="#footer">Cooking Tips</a></div>
+    <div class="footer-column"><h3>For Restaurants</h3><a href="#footer">Partner With Us</a><a href="#footer">List Your Business</a><a href="#footer">Advertise</a></div>
+    <div class="footer-column"><h3>Support</h3><a href="#footer">Help Center</a><a href="#footer">Contact Us</a><a href="#footer">FAQs</a></div>
+    <div class="store-badges"><a href="#app" aria-label="Download on the App Store"> App Store</a><a href="#app" aria-label="Get it on Google Play">▶ Google Play</a></div>
+  </footer>
+  <div class="copyright">© 2026 Roma. All rights reserved. <span><a href="#footer">Privacy Policy</a>　|　<a href="#footer">Terms of Service</a></span></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
