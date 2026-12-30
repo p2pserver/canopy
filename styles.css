@@ -1,0 +1,91 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fbf5eb;color:#101b16;font-family:"Nunito Sans",Arial,sans-serif}a{color:inherit;text-decoration:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+:root{--cream:#fbf5eb;--red:#b50e17;--green:#07351f;--ink:#111a16;--line:#e9dfd0}
+.site-header{height:82px;display:flex;align-items:center;gap:clamp(18px,3vw,48px);padding:0 clamp(24px,5.2vw,82px);background:rgba(255,252,246,.92);border-bottom:1px solid #eee5d8;position:relative;z-index:10}.brand{display:flex;align-items:center;gap:12px;font-size:38px;font-weight:900;letter-spacing:-1.8px;white-space:nowrap}.brand-mark{width:68px;height:56px;border-radius:15px;background:#fff;border:1px solid #eee5d8;display:grid;place-items:center;color:#c80d20;font-size:45px;font-weight:1000;font-style:italic;line-height:1;transform:skew(-9deg);text-shadow:1px 1px 0 #f4b5b5}
+.nav-search{height:46px;display:flex;align-items:center;flex:1;max-width:490px;border:2px solid var(--green);border-radius:28px;overflow:hidden;background:#fff;min-width:220px}.nav-search select{height:100%;border:0;border-right:1px solid #e8e1d7;background:#fbf7f0;padding:0 16px;font:800 15px inherit;color:var(--ink);outline:none}.nav-search input{border:0;outline:none;min-width:0;flex:1;padding:0 14px;font:400 15px "Nunito Sans",sans-serif}.search-submit{height:46px;width:55px;border:0;background:var(--green);color:#fff;font-size:30px;cursor:pointer}.primary-nav{display:flex;align-items:center;gap:clamp(16px,2.4vw,38px);margin-left:auto;white-space:nowrap;font-size:17px;font-weight:900}.primary-nav a:hover,.footer-column a:hover{color:var(--red)}.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--red);color:#fff;border:2px solid var(--red);border-radius:17px;padding:16px 28px;font-size:18px;font-weight:900;box-shadow:0 2px 0 rgba(80,0,0,.08);transition:transform .18s,background .18s}.button:hover{transform:translateY(-2px);background:#960b13}.button-small{padding:11px 20px;border-radius:16px;font-size:16px}.button-outline{background:transparent;color:var(--ink);border-color:var(--green)}.button-outline:hover{background:#edf2e9;color:var(--green)}.menu-toggle{display:none;background:none;border:0;font-size:27px}
+.hero{min-height:420px;display:grid;grid-template-columns:47% 53%;position:relative;overflow:hidden;background:linear-gradient(105deg,#fcf7ef 0%,#fbf3e8 58%,#f6e9d8 100%)}.hero-copy{padding:52px 0 48px clamp(28px,6.2vw,96px);align-self:center;position:relative;z-index:2}.hero h1{font-size:clamp(40px,3.5vw,58px);line-height:1.03;letter-spacing:-2.2px;margin:0 0 14px;font-weight:1000}.hero h1 span{color:var(--red)}.hero-subtitle{font-size:21px;line-height:1.35;max-width:590px;margin:0 0 30px}.hero-actions{display:flex;gap:22px;align-items:center;flex-wrap:wrap}.play-icon{display:grid;place-items:center;width:26px;height:26px;border:2px solid var(--green);border-radius:50%;font-size:12px;padding-left:2px}.hero-visual{height:420px;position:relative;overflow:hidden}.red-swoosh{position:absolute;z-index:0;left:4%;top:-30%;width:46%;height:155%;background:#c90018;transform:skew(-24deg);border-radius:55% 0 0 0}.hero-food{position:absolute;right:0;top:0;width:58%;height:100%;object-fit:cover;object-position:center}.phone{position:absolute;z-index:2;left:14%;top:4px;width:330px;height:480px;border:10px solid #171b1d;border-radius:48px;background:#fff;box-shadow:0 12px 25px #0005;padding:13px 13px 18px;transform:rotate(5deg);overflow:hidden}.phone-top{display:flex;justify-content:space-between;font-size:10px;font-weight:900;padding:0 8px 8px}.phone-brand{font-size:23px;font-weight:1000;display:flex;align-items:center;gap:7px;padding:3px 8px 12px}.mini-r{color:var(--red);font-style:italic;font-weight:1000}.phone-menu{margin-left:auto}.phone-search{border:1px solid #aaa;border-radius:20px;padding:8px 12px;font-size:12px;color:#666}.phone-search b{float:right;color:#fff;background:var(--green);border-radius:50%;padding:2px 8px;margin-top:-5px}.phone-feature{position:relative;height:135px;margin-top:12px;border-radius:17px;overflow:hidden;color:#fff}.phone-feature img{width:100%;height:100%;object-fit:cover}.phone-feature:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0009,transparent)}.phone-feature-text{position:absolute;z-index:1;left:15px;top:18px;font-size:17px;line-height:1.1}.phone-feature-text span{display:block;background:var(--red);padding:6px 12px;border-radius:18px;margin-top:10px;width:max-content;font-size:12px}.phone-cats{display:flex;justify-content:space-between;gap:5px;margin-top:17px}.phone-cats span{display:flex;flex-direction:column;align-items:center;gap:5px;border:1px solid #eee;border-radius:12px;padding:9px 5px;font-size:21px;flex:1}.phone-cats b{font-size:11px;text-align:center;line-height:1.05}.hero-how{display:none}
+.content-section{padding:15px clamp(24px,5vw,78px) 0}.section-heading{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0 0 10px}.section-heading h2{font-size:clamp(25px,2.2vw,34px);line-height:1.1;color:var(--green);margin:0;font-weight:1000;letter-spacing:-.7px}.section-heading>a{color:var(--red);font-size:17px;font-weight:900;white-space:nowrap}.section-heading>a span{font-size:22px;margin-left:5px}.featured-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.featured-card{display:flex;align-items:center;min-height:112px;background:#fffaf3;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 2px 3px #0000000c}.featured-card img{width:42%;height:112px;object-fit:cover}.featured-card div{padding:12px 17px}.featured-card h3,.meal-card h3,.season-card h3{font-size:20px;font-weight:1000;margin:0 0 3px;line-height:1.1}.featured-card p,.season-card p{font-size:16px;line-height:1.25;margin:0}.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.meal-card{display:block;background:#fffaf3;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 2px 3px #0000000c}.meal-image{height:105px;position:relative}.meal-image img{width:100%;height:100%;object-fit:cover}.time-pill{position:absolute;left:12px;bottom:7px;background:#fffdf7;border-radius:18px;padding:3px 9px;font-size:14px;font-weight:900}.meal-card h3{padding:7px 14px 10px;font-size:18px}.seasonal-section{padding-bottom:18px}.seasonal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.season-card{display:flex;align-items:center;min-height:88px;background:#fffaf3;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 2px 3px #0000000c}.season-card img{width:42%;height:88px;object-fit:cover}.season-card div{padding:8px 12px}.season-card h3{font-size:17px}.season-card p{font-size:14px}
+.site-footer{background:#062d1b;color:#fff;display:grid;grid-template-columns:1.55fr 1fr .85fr 1fr .8fr 1.25fr;gap:24px;padding:24px clamp(24px,4.5vw,70px);align-items:start}.brand-footer{font-size:30px;color:#fff;gap:9px}.brand-footer .brand-mark{width:44px;height:36px;font-size:30px;border-radius:9px}.footer-brand p{max-width:260px;font-size:15px;line-height:1.3;margin:8px 0 0}.footer-column{border-left:1px solid #ffffff66;padding-left:24px;min-height:78px;display:flex;flex-direction:column;gap:3px;font-size:14px}.footer-column h3{font-size:16px;margin:0 0 3px;font-weight:900}.store-badges{display:flex;gap:10px;align-self:center;flex-wrap:wrap}.store-badges a{background:#050505;border:1px solid #aaa;border-radius:7px;padding:9px 12px;color:#fff;font-size:14px;font-weight:800;white-space:nowrap}.copyright{background:#062d1b;color:#fff;padding:0 4.5% 13px;font-size:12px;display:flex;justify-content:space-between}.copyright a{color:#fff}.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#092e1d;color:white;padding:12px 20px;border-radius:12px;box-shadow:0 8px 24px #0003;transition:.2s;z-index:20}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1150px){.site-header{gap:18px}.brand{font-size:30px}.brand-mark{width:54px;height:46px;font-size:37px}.primary-nav{gap:15px;font-size:15px}.nav-search{max-width:390px}.hero-copy{padding-left:5vw}.phone{left:10%;transform:scale(.9) rotate(5deg);transform-origin:top left}.site-footer{grid-template-columns:1.4fr 1fr 1fr 1fr;}.store-badges{grid-column:2/5}}
+@media(max-width:800px){.site-header{height:auto;min-height:72px;flex-wrap:wrap;padding:12px 20px;gap:12px}.brand{font-size:28px}.brand-mark{width:48px;height:42px;font-size:34px}.nav-search{order:3;flex-basis:100%;max-width:none}.menu-toggle{display:block;margin-left:auto}.primary-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fffaf3;padding:18px 22px;box-shadow:0 8px 16px #0002;flex-direction:column;align-items:stretch;gap:16px}.primary-nav.open{display:flex}.primary-nav .button{align-self:flex-start}.hero{grid-template-columns:1fr}.hero-copy{padding:34px 24px 20px}.hero h1{font-size:42px}.hero-subtitle{font-size:18px}.hero-visual{height:340px}.phone{left:18%;top:0;transform:scale(.72) rotate(5deg);transform-origin:top left}.hero-food{width:55%}.red-swoosh{left:9%;width:45%}.hero-actions{display:none}.hero-how{display:inline-flex;position:absolute;z-index:4;left:24px;bottom:20px;padding:10px 15px;font-size:14px}.featured-grid{grid-template-columns:1fr}.featured-card img{width:38%}.quick-grid{grid-template-columns:repeat(2,1fr)}.seasonal-grid{grid-template-columns:repeat(2,1fr)}.site-footer{grid-template-columns:repeat(2,1fr)}.footer-brand{grid-column:1/-1}.store-badges{grid-column:1/-1}.footer-column{padding-left:14px}.copyright{gap:10px;flex-direction:column}}
+@media(max-width:480px){.hero h1{font-size:36px}.hero-visual{height:285px}.phone{left:16%;transform:scale(.58) rotate(5deg)}.hero-food{width:60%}.section-heading{align-items:flex-start}.section-heading h2{font-size:24px}.section-heading>a{font-size:13px}.quick-grid,.seasonal-grid{gap:10px}.meal-image{height:90px}.meal-card h3{font-size:15px;padding:7px}.season-card{display:block}.season-card img{width:100%;height:90px}.season-card div{padding:9px}.season-card h3{font-size:15px}.season-card p{font-size:13px}.featured-card h3{font-size:17px}.featured-card p{font-size:14px}.site-footer{gap:18px 8px}.footer-column{font-size:13px}.footer-column h3{font-size:14px}.store-badges a{font-size:12px}.content-section{padding-left:16px;padding-right:16px}}
+
+
+/* Shop Kitchen Essentials & Meal Solutions */
+.shop-section{position:relative;margin:4px clamp(16px,3.5vw,54px) 22px;padding:8px 22px 16px;border-radius:28px;background:#f0f2e5}
+.shop-heading{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:0 0 12px}
+.shop-heading h2{color:#07351f;font-size:clamp(25px,2.15vw,34px);line-height:1.1;letter-spacing:-.7px;margin:0;font-weight:1000}
+.shop-heading p{margin:5px 0 0;color:#1e2d25;font-size:17px;line-height:1.35}
+.shop-heading>a{color:#b50e17;font-size:18px;font-weight:900;white-space:nowrap}
+.shop-heading>a span{font-size:22px;margin-left:5px}
+.shop-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.shop-card{display:flex;align-items:center;gap:12px;min-height:126px;padding:9px;background:#fffaf3;border:1px solid #eee5d8;border-radius:22px;overflow:hidden;box-shadow:0 2px 4px #0000000d;transition:transform .18s,box-shadow .18s}
+.shop-card:hover{transform:translateY(-3px);box-shadow:0 7px 18px #382b1717}
+.shop-card img{width:44%;height:108px;flex:0 0 44%;object-fit:cover;border-radius:13px}
+.shop-card div{min-width:0;padding-right:3px}
+.shop-card h3{margin:0 0 6px;font-size:17px;line-height:1.05;font-weight:1000}
+.shop-card p{margin:0;font-size:14px;line-height:1.2}
+@media(max-width:1250px){.shop-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.shop-card{min-height:116px}}
+@media(max-width:800px){.shop-section{margin:4px 16px 20px;padding:12px}.shop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.shop-heading{align-items:flex-start;flex-direction:column;gap:8px}.shop-heading p{font-size:15px}.shop-grid{grid-template-columns:1fr;gap:10px}.shop-card{min-height:112px}.shop-card img{width:35%;height:96px;flex-basis:35%}}
+
+/* Delivery-focused phone mockup */
+.phone-feature-text{left:15px;right:12px;top:18px;font-size:17px;line-height:1.12;max-width:190px}
+.phone-order{display:inline-flex;margin-top:12px;padding:7px 13px;border-radius:20px;background:var(--red);color:#fff;font-size:12px;font-weight:900}
+/* Grocery and convenience marketplace promotional banner */
+.grocery-promo{position:relative;isolation:isolate;min-height:270px;margin:8px clamp(16px,3.5vw,54px) 26px;border-radius:28px;overflow:hidden;display:flex;align-items:center;background:linear-gradient(90deg,rgba(7,31,21,.88) 0%,rgba(7,31,21,.68) 48%,rgba(7,31,21,.08) 100%),url("https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1800&q=90") center 48%/cover no-repeat;box-shadow:0 8px 24px rgba(27,35,23,.10)}
+.grocery-promo-content{max-width:650px;padding:34px 42px;color:#fff}
+.grocery-promo .eyebrow{display:inline-block;margin-bottom:10px;color:#f4d9ad;font-size:12px;letter-spacing:2px;font-weight:900}
+.grocery-promo h2{margin:0 0 10px;font-size:clamp(30px,3vw,44px);line-height:1.04;letter-spacing:-1px;font-weight:1000}
+.grocery-promo p{max-width:560px;margin:0 0 20px;font-size:17px;line-height:1.45;color:#f8f5ef}
+.grocery-cta-button{background:#b50e17;border-color:#b50e17}.grocery-cta-button:hover{background:#960b13}
+/* Black footer without vertical dividers */
+.site-footer{background:#050505!important}
+.footer-column{border-left:0!important;padding-left:0!important}
+.copyright{background:#050505!important}
+@media(max-width:800px){.grocery-promo{min-height:300px;margin:8px 16px 22px;background-position:58% center}.grocery-promo-content{padding:28px 24px;max-width:560px}}
+@media(max-width:480px){.grocery-promo{min-height:330px;border-radius:20px;background-position:60% center}.grocery-promo-content{padding:24px 20px}.grocery-promo h2{font-size:31px}.grocery-promo p{font-size:15px}.grocery-cta-button{font-size:15px;padding:13px 17px}}
+
+
+/* =========================================
+   CANOPY BRAND REFRESH
+   Transparent crescent + script wordmark
+========================================= */
+:root{--brand-script:"Pacifico",cursive}
+.site-header .brand{gap:10px;font-size:inherit;font-weight:400;letter-spacing:normal}
+.site-header .brand-mark{display:block;width:62px;height:62px;flex:0 0 62px;padding:0;background:transparent;border:0;border-radius:0;transform:none;text-shadow:none}
+.brand-name{font-family:var(--brand-script);font-size:39px;font-weight:400;line-height:1.35;letter-spacing:-1.5px;color:var(--ink);white-space:nowrap}
+.phone-brand{display:flex;align-items:center;gap:7px;padding:3px 8px 12px;font-size:inherit;font-weight:400}
+.phone-brand-mark{display:block;width:35px;height:35px;flex:0 0 35px}
+.phone-brand-name{font-family:var(--brand-script);font-size:23px;font-weight:400;letter-spacing:-1px;line-height:1.4;color:var(--ink)}
+.phone-menu{margin-left:auto;font-family:"Nunito Sans",sans-serif;font-weight:900}
+.mini-r{display:none}
+.brand-footer{gap:9px;color:#fff}
+.brand-footer .brand-mark{width:46px;height:46px;flex-basis:46px}
+.brand-footer .brand-name{font-size:29px;color:#fff}
+@media(max-width:1150px){
+ .site-header .brand-mark{width:52px;height:52px;flex-basis:52px}
+ .brand-name{font-size:33px}
+}
+@media(max-width:800px){
+ .site-header .brand{gap:7px}
+ .site-header .brand-mark{width:45px;height:45px;flex-basis:45px}
+ .brand-name{font-size:29px}
+ .phone-brand-name{font-size:21px}
+}
+@media(max-width:480px){
+ .site-header .brand-mark{width:40px;height:40px;flex-basis:40px}
+ .brand-name{font-size:26px}
+}
+
+
+/* Canopy story cards below the everyday essentials banner */
+.canopy-story{padding-top:10px;padding-bottom:34px}
+.canopy-story .section-heading{margin-bottom:16px}
+.story-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.story-card{background:#fffaf3;border:1px solid #e9dfd0;border-radius:20px;overflow:hidden;box-shadow:0 3px 10px rgba(30,40,30,.06)}
+.story-card img{display:block;width:100%;height:205px;object-fit:cover}
+.story-card div{padding:14px 16px 17px}
+.story-card h3{margin:0 0 5px;color:#111a16;font-size:19px;font-weight:1000}
+.story-card p{margin:0;color:#39463d;font-size:15px;line-height:1.4}
+@media(max-width:800px){.story-card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.story-card img{height:160px}}
+@media(max-width:520px){.story-card-grid{grid-template-columns:1fr}.story-card img{height:190px}}

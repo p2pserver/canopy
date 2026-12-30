@@ -1,12 +1,11 @@
-# Roma Recipe Discovery Landing Page
+# Canopy Recipe Discovery + Grocery Marketplace Demo
 
-## Files
-- `index.html` — page structure and content
-- `styles.css` — responsive styling
-- `script.js` — navigation toggle, search interaction, and smooth scrolling
+- `index.html`, `styles.css`, `script.js`: Canopy landing page with the delivery-focused phone mockup, **Become a Partner** CTA, grocery marketplace promo banner, and black footer without vertical dividers.
+- `grocery.html`, `grocery.css`, `grocery.js`: a modern grocery/convenience shopping page with a category/store sidebar, product search, store quick filters, sorting, and demo add-to-list interactions.
 
-## Run locally
-Open `index.html` in a browser. The page uses Google Fonts and Unsplash-hosted food photography, so an internet connection is required for those assets.
+Open `index.html` and select **Shop Groceries & Essentials** to open the grocery marketplace.
 
-## Customization
-Replace the Unsplash image URLs in `index.html` with your own optimized image assets. Connect the search form handler in `script.js` to your recipe API, WordPress search endpoint, or CMS.
+**Integration note:** Product names, prices, retailer listings, and inventory are illustrative demo data. Live inventory, location-aware pricing, checkout, delivery availability, and retailer affiliate links require integrations with the relevant providers. Fonts and photography are externally hosted.
+
+
+Brand refresh: the header, phone preview, footer, and grocery marketplace now use a transparent black/white/red crescent SVG and a Pacifico script Canopy wordmark. The crescent is embedded inline, so no separate logo asset is required.

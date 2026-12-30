@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf5eb">
+  <meta name="description" content="Discover recipes, plan meals, and find ingredients near you with Canopy.">
+  <title>Canopy — Discover, Cook &amp; Save</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Canopy home">
+      <svg class="brand-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <g fill="#f47721">
+    <circle cx="40" cy="9" r="4.1"/><circle cx="29" cy="10" r="4.1"/><circle cx="20" cy="17" r="4.1"/>
+    <circle cx="14" cy="28" r="4.1"/><circle cx="14" cy="40" r="4.1"/><circle cx="20" cy="50" r="4.1"/>
+    <circle cx="30" cy="56" r="4.1"/><circle cx="41" cy="54" r="4.1"/><circle cx="49" cy="46" r="4.1"/>
+    <circle cx="51" cy="35" r="4.1"/><circle cx="47" cy="24" r="4.1"/><circle cx="38" cy="19" r="4.1"/>
+  </g>
+</svg>
+      <span class="brand-name">Canopy</span>
+    </a>
+
+    <form class="nav-search" id="searchForm" role="search">
+      <label class="sr-only" for="searchType">Search category</label>
+      <select id="searchType" aria-label="Search category">
+        <option>Recipes</option><option>Quick Meals</option><option>Healthy Recipes</option>
+        <option>Low Carb Recipes</option>
+        <option>Holiday Recipes</option>
+        <option>Soulfood Recipes</option><option>Vegan Recipes</option>
+      </select>
+      <label class="sr-only" for="searchInput">Search recipes, meals, or ingredients</label>
+      <input id="searchInput" type="search" placeholder="Search recipes, meals, or ingredients..." autocomplete="off">
+      <button class="search-submit" type="submit" aria-label="Search"><span aria-hidden="true">⌕</span></button>
+    </form>
+
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation">☰</button>
+    <nav class="primary-nav" id="primaryNav">
+      <a href="#how-it-works">How It Works</a>
+      <a href="#quick-meals">Simple Recipes</a>
+      <a href="grocery.html">Shop</a>
+      <a href="#footer" class="sign-in">Sign In</a>
+      <a href="#app" class="button button-small">Get the App</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="app">
+      <div class="hero-copy">
+        <h1>Discover, cook and<br>save on <span>great meals.</span></h1>
+        <p class="hero-subtitle">Find delicious recipes, plan your meals, and shop ingredients near you — all in one place.</p>
+        <div class="hero-actions">
+          <a class="button" href="#footer">Become a Partner <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="#how-it-works"><span class="play-icon">▶</span> See How It Works</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" id="how-it-works">
+        <div class="red-swoosh"></div>
+        <img class="hero-food" src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1000&q=85" alt="A bowl of pasta with tomato sauce and fresh basil">
+        <div class="phone" aria-label="Canopy recipe app preview">
+          <div class="phone-top"><span>9:41</span><span>● ● ▰</span></div>
+          <div class="phone-brand">
+            <svg class="phone-brand-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <g fill="#f47721">
+    <circle cx="40" cy="9" r="4.1"/><circle cx="29" cy="10" r="4.1"/><circle cx="20" cy="17" r="4.1"/>
+    <circle cx="14" cy="28" r="4.1"/><circle cx="14" cy="40" r="4.1"/><circle cx="20" cy="50" r="4.1"/>
+    <circle cx="30" cy="56" r="4.1"/><circle cx="41" cy="54" r="4.1"/><circle cx="49" cy="46" r="4.1"/>
+    <circle cx="51" cy="35" r="4.1"/><circle cx="47" cy="24" r="4.1"/><circle cx="38" cy="19" r="4.1"/>
+  </g>
+</svg>
+            <span class="phone-brand-name">Canopy</span>
+            <span class="phone-menu" aria-hidden="true">☰</span>
+          </div>
+          <div class="phone-search">Search recipes... <b>⌕</b></div>
+          <div class="phone-feature">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=80" alt="">
+            <div class="phone-feature-text"><strong>Quality recipes from<br>table tops to<br>dining table</strong><a href="grocery.html" class="phone-order">Order Now →</a></div>
+          </div>
+        </div>
+        <a class="button button-outline hero-how" href="#how-it-works"><span class="play-icon">▶</span> See How It Works</a>
+      </div>
+    </section>
+
+    <section class="content-section featured-section" id="featured">
+      <div class="section-heading">
+        <h2>Explore Featured Recipes</h2>
+      </div>
+      <div class="featured-grid">
+        <a class="featured-card" href="#quick-meals">
+          <img src="pizza-1498148703.jpg" alt="Roasted chicken with herbs" onerror="this.src='https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=700&q=80'">
+          <div><h3>Main Dishes</h3><p>Hearty recipes for lunch and dinner.</p></div>
+        </a>
+        <a class="featured-card" href="#quick-meals">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80" alt="Fresh healthy salad">
+          <div><h3>Healthy Recipes</h3><p>Nutritious and delicious meals for any lifestyle.</p></div>
+        </a>
+        <a class="featured-card" href="#seasonal">
+          <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=80" alt="Cupcakes with frosting">
+          <div><h3>Desserts &amp; Baking</h3><p>Cakes, cookies, and sweet treats for every occasion.</p></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="content-section" id="quick-meals">
+      <div class="section-heading">
+        <h2>Easy Dinner Recipes</h2>
+      </div>
+      <div class="quick-grid">
+        <a class="meal-card" href="#featured"><div class="meal-image"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=700&q=85" alt="Garlic butter salmon with vegetables"><span class="time-pill">◷ 30 min</span></div><h3>Garlic Butter Salmon</h3></a>
+        <a class="meal-card" href="#featured"><div class="meal-image"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=85" alt="Chicken stir fry with vegetables"><span class="time-pill">◷ 30 min</span></div><h3>Chicken Stir-Fry</h3></a>
+        <a class="meal-card" href="#featured"><div class="meal-image"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=85" alt="Creamy chicken pasta"><span class="time-pill">◷ 30 min</span></div><h3>Creamy Chicken Pasta</h3></a>
+        <a class="meal-card" href="#featured"><div class="meal-image"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=85" alt="Golden quesadillas"><span class="time-pill">◷ 30 min</span></div><h3>Cheese Quesadillas</h3></a>
+      </div>
+    </section>
+
+    <section class="content-section seasonal-section" id="seasonal">
+      <div class="section-heading">
+        <h2>Popular Seasonal Favorites</h2>
+      </div>
+      <div class="seasonal-grid">
+        <a class="season-card" href="#featured"><img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&fit=crop&w=500&q=85" alt="Creamy autumn soup"><div><h3>Fall Favorites</h3><p>Cozy recipes with seasonal flavors.</p></div></a>
+        <a class="season-card" href="#featured"><img src="DSC_7044.jpg" alt="Holiday roast dinner"><div><h3>Holiday Recipes</h3><p>Festive meals for every celebration.</p></div></a>
+        <a class="season-card" href="#featured"><img src="fresh-spring-rolls-recipe-1.jpg" alt="Fresh seasonal berries" onerror="this.src='https://images.unsplash.com/photo-1490474418585-ba9ba4a0e1d9?auto=format&fit=crop&w=500&q=85'"><div><h3>Spring Recipes</h3><p>Fresh and flavorful seasonal dishes.</p></div></a>
+        <a class="season-card" href="#featured"><img src="https://images.unsplash.com/photo-1560089000-7433a4ebbd64?auto=format&fit=crop&w=500&q=85" alt="Fresh summer corn and vegetables"><div><h3>Summer Recipes</h3><p>Light, fresh meals for warmer days.</p></div></a>
+      </div>
+    </section>
+
+    <section class="grocery-promo" id="shop">
+      <div class="grocery-promo-content">
+        <h2>Everyday essentials,<br>delivered to your door.</h2>
+        <a class="button grocery-cta-button" href="grocery.html">Shop Now <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="canopy-story content-section" aria-labelledby="canopy-story-title">
+      <div class="section-heading"><h2 id="canopy-story-title">Our Story</h2></div>
+      <div class="story-card-grid">
+        <article class="story-card">
+          <img src="story-1.jpg" alt="Friends sharing a meal at an outdoor Miami cafe">
+          <div><h3>Dine Local</h3><p>Discover recipes and meals inspired by Miami’s diverse flavors.</p></div>
+        </article>
+        <article class="story-card">
+          <img src="story-2.jpg" alt="A shopper choosing fresh produce at a neighborhood market">
+          <div><h3>Shop &amp; Save</h3><p>Find everyday essentials, local deals, and fresh favorites nearby.</p></div>
+        </article>
+        <article class="story-card">
+          <img src="story-3.jpg" alt="A delivery partner bringing groceries to a customer’s door">
+          <div><h3>To Your Door</h3><p>Get the groceries and essentials you need, delivered with care.</p></div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="footer-brand">
+      <a class="brand brand-footer" href="#" aria-label="Canopy home"><svg class="brand-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <g fill="#f47721">
+    <circle cx="40" cy="9" r="4.1"/><circle cx="29" cy="10" r="4.1"/><circle cx="20" cy="17" r="4.1"/>
+    <circle cx="14" cy="28" r="4.1"/><circle cx="14" cy="40" r="4.1"/><circle cx="20" cy="50" r="4.1"/>
+    <circle cx="30" cy="56" r="4.1"/><circle cx="41" cy="54" r="4.1"/><circle cx="49" cy="46" r="4.1"/>
+    <circle cx="51" cy="35" r="4.1"/><circle cx="47" cy="24" r="4.1"/><circle cx="38" cy="19" r="4.1"/>
+  </g>
+</svg><span class="brand-name">Canopy</span></a>
+      <p>Discover recipes, plan meals, and find ingredients near you.</p>
+    </div>
+    <!-- <div class="footer-column"><h3>Recipes &amp; Meal Plans</h3><a href="#featured">Browse Recipes</a><a href="#quick-meals">Simple Recipes</a><a href="#featured">Healthy Recipes</a></div>
+    <div class="footer-column"><h3>Books</h3><a href="grocery.html">Groceries &amp; Essentials</a><a href="grocery.html">Shop by Store</a><a href="#footer">Cooking Tips</a></div>
+    <div class="footer-column"><h3>For Restaurants</h3><a href="#footer">Partner With Us</a><a href="#footer">List Your Business</a><a href="#footer">Advertise</a></div>
+    <div class="footer-column"><h3>Support</h3><a href="#footer">Help Center</a><a href="#footer">Contact Us</a><a href="#footer">FAQs</a></div>
+    <div class="store-badges"><a href="#app" aria-label="Download on the App Store"> App Store</a><a href="#app" aria-label="Get it on Google Play">▶ Google Play</a></div> -->
+  </footer>
+  <div class="copyright">© 2026 Canopy. All rights reserved. <span><a href="#footer">Privacy Policy</a>　|　<a href="#footer">Terms of Service</a></span></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
